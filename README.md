@@ -6,6 +6,7 @@
 
 [![Repositories](https://img.shields.io/badge/Repositories-344B63?style=flat-square&logo=github&logoColor=white)](https://github.com/AtharvaRaut-01?tab=repositories)
 [![LeetCode](https://img.shields.io/badge/LeetCode-526D82?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Atharva_Raut_/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-526D82?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/circus_maximus)
 [![Current project](https://img.shields.io/badge/Current_project-CompanyOS-526D82?style=flat-square)](https://github.com/AtharvaRaut-01/CompanyOS-AI)
 
 </div>
@@ -50,7 +51,7 @@ Additional areas: SQL · pgvector · REST APIs · RAG · embeddings
 
 ## Problem solving
 
-I practice data structures and algorithms on LeetCode, with an emphasis on problem-solving patterns, complexity analysis and efficient implementations.
+I practice data structures and algorithms on LeetCode and competitive programming on CodeChef, with an emphasis on problem-solving patterns, complexity analysis and efficient implementations.
 
 <div align="center">
 
@@ -61,7 +62,9 @@ I practice data structures and algorithms on LeetCode, with an emphasis on probl
   </picture>
 </a>
 
-[View LeetCode profile →](https://leetcode.com/u/Atharva_Raut_/)
+[View LeetCode profile →](https://leetcode.com/u/Atharva_Raut_/) · [View CodeChef profile →](https://www.codechef.com/users/circus_maximus)
+
+[![CodeChef — circus_maximus](https://img.shields.io/badge/CodeChef-circus__maximus-526D82?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/circus_maximus)
 
 <sub>Statistics are generated dynamically by LeetCard and may be cached.</sub>
 
