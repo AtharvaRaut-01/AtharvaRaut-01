@@ -5,6 +5,7 @@
 **AI & Data Science undergraduate · VIT Pune · Class of 2027**
 
 [![Repositories](https://img.shields.io/badge/Repositories-344B63?style=flat-square&logo=github&logoColor=white)](https://github.com/AtharvaRaut-01?tab=repositories)
+[![LeetCode](https://img.shields.io/badge/LeetCode-526D82?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Atharva_Raut_/)
 [![Current project](https://img.shields.io/badge/Current_project-CompanyOS-526D82?style=flat-square)](https://github.com/AtharvaRaut-01/CompanyOS-AI)
 
 </div>
@@ -51,7 +52,20 @@ Additional areas: SQL · pgvector · REST APIs · RAG · embeddings
 
 I practice data structures and algorithms on LeetCode, with an emphasis on problem-solving patterns, complexity analysis and efficient implementations.
 
-<!-- Add verified LeetCode profile URL and dynamic statistics card here. -->
+<div align="center">
+
+<a href="https://leetcode.com/u/Atharva_Raut_/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Atharva_Raut_?theme=dark&amp;font=Inter&amp;ext=contest&amp;border=0&amp;radius=8"/>
+    <img width="540" src="https://leetcard.jacoblin.cool/Atharva_Raut_?theme=light&amp;font=Inter&amp;ext=contest&amp;border=0&amp;radius=8" alt="LeetCode problem-solving statistics and contest rating"/>
+  </picture>
+</a>
+
+[View LeetCode profile →](https://leetcode.com/u/Atharva_Raut_/)
+
+<sub>Statistics are generated dynamically by LeetCard and may be cached.</sub>
+
+</div>
 
 ## GitHub activity
 
