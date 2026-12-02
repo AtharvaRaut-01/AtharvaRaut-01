@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:172b42,100:344b63&amp;height=155&amp;section=header&amp;text=Atharva%20Raut&amp;fontSize=44&amp;fontColor=ffffff&amp;fontAlignY=39&amp;desc=Software%20Engineering%20%7C%20Backend%20%26%20Applied%20AI&amp;descAlignY=70&amp;descSize=17" alt="Atharva Raut — Software Engineering, Backend and Applied AI"/>
+<img width="100%" src="./assets/profile-banner.svg" alt="Atharva Raut — Software Engineering, Backend and Applied AI"/>
 
 **AI & Data Science undergraduate · VIT Pune · Class of 2027**
 
@@ -55,18 +55,13 @@ I practice data structures and algorithms on LeetCode and competitive programmin
 
 <div align="center">
 
-<a href="https://leetcode.com/u/Atharva_Raut_/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Atharva_Raut_?theme=dark&amp;font=Inter&amp;ext=contest&amp;border=0&amp;radius=8"/>
-    <img width="540" src="https://leetcard.jacoblin.cool/Atharva_Raut_?theme=light&amp;font=Inter&amp;ext=contest&amp;border=0&amp;radius=8" alt="LeetCode problem-solving statistics and contest rating"/>
-  </picture>
-</a>
+[![LeetCode solved problems and contest statistics](https://leetcard.jacoblin.cool/Atharva_Raut_?theme=dark&ext=contest)](https://leetcode.com/u/Atharva_Raut_/)
 
 [View LeetCode profile →](https://leetcode.com/u/Atharva_Raut_/) · [View CodeChef profile →](https://www.codechef.com/users/circus_maximus)
 
-[![CodeChef — circus_maximus](https://img.shields.io/badge/CodeChef-circus__maximus-526D82?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/circus_maximus)
 
-<sub>Statistics are generated dynamically by LeetCard and may be cached.</sub>
+
+<sub>LeetCode card data is provided by LeetCard. If the card is unavailable, use the profile links above for current statistics. CodeChef ratings are available on the official profile.</sub>
 
 </div>
 
