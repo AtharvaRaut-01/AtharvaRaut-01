@@ -1,105 +1,92 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:09090b,50:27272a,100:52525b&amp;height=210&amp;section=header&amp;text=Atharva%20Raut&amp;fontSize=55&amp;fontColor=f4f4f5&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Backend%20Engineering%20%7C%20Applied%20AI%20%7C%20Systems&amp;descAlignY=60&amp;descSize=17&amp;descColor=d4d4d8" alt="Atharva Raut — Backend Engineering, Applied AI, Systems"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:172b42,100:344b63&amp;height=155&amp;section=header&amp;text=Atharva%20Raut&amp;fontSize=44&amp;fontColor=ffffff&amp;fontAlignY=39&amp;desc=Software%20Engineering%20%7C%20Backend%20%26%20Applied%20AI&amp;descAlignY=70&amp;descSize=17" alt="Atharva Raut — Software Engineering, Backend and Applied AI"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=3000&amp;pause=1200&amp;color=8B949E&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Building+reliable+backend+systems;Exploring+AI+infrastructure+and+RAG;Learning+distributed+systems+and+system+design" alt="Current engineering interests"/>
+**AI & Data Science undergraduate · VIT Pune · Class of 2027**
 
-[![GitHub](https://img.shields.io/badge/GitHub-18181b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AtharvaRaut-01)
-[![Repositories](https://img.shields.io/badge/Repositories-3f3f46?style=for-the-badge&logo=git&logoColor=white)](https://github.com/AtharvaRaut-01?tab=repositories)
-
-</div>
-
----
-
-## About me
-
-B.Tech student in Artificial Intelligence & Data Science at Vishwakarma Institute of Technology, Pune (2027). I am interested in building reliable backend systems, AI-powered applications and data-intensive software.
-
-```typescript
-const developer = {
-  name: "Atharva Raut",
-  education: "AI & Data Science @ VIT Pune",
-  graduation: 2027,
-  focus: ["Backend Engineering", "Applied AI", "Systems"],
-  building: "CompanyOS AI",
-  exploring: ["Distributed Systems", "RAG Evaluation", "Security"]
-};
-```
-
-## Technology stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,ts&amp;theme=dark" alt="Python, Java, C++, TypeScript"/>
-
-**Backend & frontend**
-
-<img src="https://skillicons.dev/icons?i=fastapi,spring,react&amp;theme=dark" alt="FastAPI, Spring Boot, React"/>
-
-**AI & machine learning**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&amp;theme=dark" alt="PyTorch, TensorFlow, scikit-learn"/>
-
-`RAG` · `LLMs` · `Embeddings`
-
-**Databases & infrastructure**
-
-<img src="https://skillicons.dev/icons?i=postgres,docker,git,linux,postman&amp;theme=dark" alt="PostgreSQL, Docker, Git, Linux, Postman"/>
-
-`SQL` · `pgvector` · `REST APIs`
+[![Repositories](https://img.shields.io/badge/Repositories-344B63?style=flat-square&logo=github&logoColor=white)](https://github.com/AtharvaRaut-01?tab=repositories)
+[![Current project](https://img.shields.io/badge/Current_project-CompanyOS-526D82?style=flat-square)](https://github.com/AtharvaRaut-01/CompanyOS-AI)
 
 </div>
 
----
+## About
 
-## Featured projects
+I am an Artificial Intelligence & Data Science undergraduate at Vishwakarma Institute of Technology, Pune, interested in backend engineering, applied AI and software architecture. My projects explore how databases, APIs and intelligent systems work together to solve practical problems.
 
-| Project | Overview |
+- **Building:** CompanyOS, an enterprise document assistant with permission-aware retrieval.
+- **Studying:** Distributed systems, system design, data structures and algorithms.
+- **Engineering interests:** API design, application security, database systems and AI evaluation.
+
+## Selected engineering projects
+
+| Project | Engineering focus |
 | --- | --- |
-| **[CompanyOS — Enterprise AI Assistant](https://github.com/AtharvaRaut-01/CompanyOS-AI)** | Permission-aware RAG, document ingestion, role-based access control and source-grounded responses. <br> `FastAPI` `React` `PostgreSQL` `pgvector` `Docker` |
-| **FinSimX — Trading Engine** | Simulated exchange with price-time priority matching, wallet management, settlement and real-time updates. <br> `Java` `Spring Boot` `PostgreSQL` `WebSockets` |
-| **[Drug Discovery](https://github.com/AtharvaRaut-01/Drug-Discovery)** | Machine learning for molecular representations, biological activity prediction and toxicity assessment. <br> `Python` `PyTorch` `Machine Learning` |
-| **[Mini OS Simulator](https://github.com/AtharvaRaut-01/MIni-os-simulator)** | Educational operating system simulation exploring core systems concepts. |
+| **[CompanyOS AI](https://github.com/AtharvaRaut-01/CompanyOS-AI)** | Enterprise document assistant with RAG, role-based access control, document ingestion and citations. |
+| **FinSimX** | Simulated trading exchange with price-time priority matching, wallet management, settlement and WebSocket updates. |
+| **[Drug Discovery](https://github.com/AtharvaRaut-01/Drug-Discovery)** | Machine learning for molecular representations, biological activity and toxicity prediction. |
+| **[Mini OS Simulator](https://github.com/AtharvaRaut-01/MIni-os-simulator)** | Educational exploration of operating system internals. |
 
----
+### Project spotlight — CompanyOS AI
 
-## GitHub analytics
+<img src="https://img.shields.io/badge/FastAPI-526D82?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/PostgreSQL-526D82?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/pgvector-526D82?style=flat-square" alt="pgvector"/> <img src="https://img.shields.io/badge/React-526D82?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/Docker-526D82?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker"/>
+
+The project explores a central challenge in enterprise AI: retrieving useful information while respecting document permissions.
+
+**Key engineering areas:** access-controlled retrieval, document ingestion workers, source provenance, authentication and integration testing.
+
+[Explore the source code →](https://github.com/AtharvaRaut-01/CompanyOS-AI)
+
+## Technical toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Languages | <img src="https://skillicons.dev/icons?i=python,java,cpp,ts&amp;theme=dark" height="40" alt="Python, Java, C++, TypeScript"/> |
+| Backend & web | <img src="https://skillicons.dev/icons?i=fastapi,spring,react&amp;theme=dark" height="40" alt="FastAPI, Spring Boot, React"/> |
+| AI & ML | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&amp;theme=dark" height="40" alt="PyTorch, TensorFlow, scikit-learn"/> |
+| Data & infrastructure | <img src="https://skillicons.dev/icons?i=postgres,docker,git,linux,postman&amp;theme=dark" height="40" alt="PostgreSQL, Docker, Git, Linux, Postman"/> |
+
+Additional areas: SQL · pgvector · REST APIs · RAG · embeddings
+
+## Problem solving
+
+I practice data structures and algorithms on LeetCode, with an emphasis on problem-solving patterns, complexity analysis and efficient implementations.
+
+<!-- Add verified LeetCode profile URL and dynamic statistics card here. -->
+
+## GitHub activity
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AtharvaRaut-01&amp;theme=github_dark" alt="GitHub profile activity summary"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AtharvaRaut-01&amp;theme=github_dark"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AtharvaRaut-01&amp;theme=github" alt="GitHub activity summary"/>
+</picture>
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AtharvaRaut-01&amp;theme=github_dark" alt="GitHub statistics"/>
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AtharvaRaut-01&amp;theme=github_dark" alt="Repositories by language"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AtharvaRaut-01&amp;theme=github_dark"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AtharvaRaut-01&amp;theme=github" alt="GitHub statistics"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AtharvaRaut-01&amp;theme=github_dark"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AtharvaRaut-01&amp;theme=github" alt="Repositories by language"/>
+</picture>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=AtharvaRaut-01&amp;background=0D1117&amp;border=30363D&amp;stroke=52525B&amp;ring=A1A1AA&amp;fire=E4E4E7&amp;currStreakNum=FAFAFA&amp;sideNums=D4D4D8&amp;currStreakLabel=D4D4D8&amp;sideLabels=A1A1AA&amp;dates=8B949E" alt="GitHub contribution streak"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AtharvaRaut-01&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=829ab1&amp;point=cbd5e1&amp;area=true&amp;hide_border=true"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AtharvaRaut-01&amp;bg_color=ffffff&amp;color=334155&amp;line=526d82&amp;point=172b42&amp;area=true&amp;hide_border=true" alt="Contribution activity graph"/>
+</picture>
 
-### Contribution activity
-
-[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AtharvaRaut-01&bg_color=0d1117&color=d4d4d8&line=a1a1aa&point=ffffff&area=true&area_color=52525b&hide_border=true)](https://github.com/AtharvaRaut-01)
-
-<sub>Statistics are generated by third-party services and may be cached or limited to public activity.</sub>
+<sub>Dynamic statistics are provided by third-party services and may be cached.</sub>
 
 </div>
-
----
-
-## Currently exploring
-
-- Distributed systems and scalable backend architecture
-- AI infrastructure, retrieval quality and RAG evaluation
-- Data structures and algorithms
-- Application security and authentication
 
 ## Education
 
 **Vishwakarma Institute of Technology, Pune**  
 B.Tech — Artificial Intelligence & Data Science · Expected graduation 2027
 
+---
+
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:52525b,50:27272a,100:09090b&amp;height=110&amp;section=footer&amp;animation=fadeIn" alt="Monochrome footer"/>
-
+<sub>Open to opportunities in software engineering, backend development and applied AI.</sub>
 </div>
