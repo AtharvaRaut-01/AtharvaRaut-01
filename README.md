@@ -58,7 +58,7 @@ const developer = {
 
 | Project | Overview |
 | --- | --- |
-| **CompanyOS — Enterprise AI Assistant** | Permission-aware RAG, document ingestion, role-based access control and source-grounded responses. <br> `FastAPI` `React` `PostgreSQL` `pgvector` `Docker` <br> *Private repository.* |
+| **[CompanyOS — Enterprise AI Assistant](https://github.com/AtharvaRaut-01/CompanyOS-AI)** | Permission-aware RAG, document ingestion, role-based access control and source-grounded responses. <br> `FastAPI` `React` `PostgreSQL` `pgvector` `Docker` |
 | **FinSimX — Trading Engine** | Simulated exchange with price-time priority matching, wallet management, settlement and real-time updates. <br> `Java` `Spring Boot` `PostgreSQL` `WebSockets` |
 | **[Drug Discovery](https://github.com/AtharvaRaut-01/Drug-Discovery)** | Machine learning for molecular representations, biological activity prediction and toxicity assessment. <br> `Python` `PyTorch` `Machine Learning` |
 | **[Mini OS Simulator](https://github.com/AtharvaRaut-01/MIni-os-simulator)** | Educational operating system simulation exploring core systems concepts. |
