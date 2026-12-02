@@ -1,52 +1,105 @@
-# Atharva Raut
+<div align="center">
 
-**AI & Data Science Undergraduate | Backend & Applied AI Engineering**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:09090b,50:27272a,100:52525b&amp;height=210&amp;section=header&amp;text=Atharva%20Raut&amp;fontSize=55&amp;fontColor=f4f4f5&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Backend%20Engineering%20%7C%20Applied%20AI%20%7C%20Systems&amp;descAlignY=60&amp;descSize=17&amp;descColor=d4d4d8" alt="Atharva Raut — Backend Engineering, Applied AI, Systems"/>
 
-I am a B.Tech student at Vishwakarma Institute of Technology, Pune (2027), interested in building reliable backend systems, AI-powered applications and data-intensive software.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=3000&amp;pause=1200&amp;color=8B949E&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Building+reliable+backend+systems;Exploring+AI+infrastructure+and+RAG;Learning+distributed+systems+and+system+design" alt="Current engineering interests"/>
 
-My interests include backend architecture, distributed systems, applied artificial intelligence and database engineering.
+[![GitHub](https://img.shields.io/badge/GitHub-18181b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AtharvaRaut-01)
+[![Repositories](https://img.shields.io/badge/Repositories-3f3f46?style=for-the-badge&logo=git&logoColor=white)](https://github.com/AtharvaRaut-01?tab=repositories)
 
-## Technical Skills
+</div>
 
-| Domain | Technologies |
-|---|---|
-| Languages | Python, Java, C++, SQL |
-| Backend | FastAPI, Spring Boot, REST APIs |
-| Databases | PostgreSQL, pgvector |
-| AI & ML | RAG, LLMs, Embeddings, PyTorch |
-| Frontend | React, TypeScript |
-| Developer Tools | Docker, Git, Linux, Postman |
+---
 
-## Featured Projects
+## About me
 
-### CompanyOS — Enterprise AI Assistant
-A permission-aware enterprise AI assistant featuring document ingestion, retrieval-augmented generation, role-based access control and source-grounded responses.
+B.Tech student in Artificial Intelligence & Data Science at Vishwakarma Institute of Technology, Pune (2027). I am interested in building reliable backend systems, AI-powered applications and data-intensive software.
 
-**Stack:** FastAPI, React, PostgreSQL, pgvector, Docker
+```typescript
+const developer = {
+  name: "Atharva Raut",
+  education: "AI & Data Science @ VIT Pune",
+  graduation: 2027,
+  focus: ["Backend Engineering", "Applied AI", "Systems"],
+  building: "CompanyOS AI",
+  exploring: ["Distributed Systems", "RAG Evaluation", "Security"]
+};
+```
 
-### FinSimX — Trading Engine
-A simulated trading exchange featuring price-time priority order matching, wallet management, trade settlement and real-time market updates.
+## Technology stack
 
-**Stack:** Java, Spring Boot, PostgreSQL, WebSockets
+<div align="center">
 
-### Drug Discovery — Machine Learning
-A machine learning project exploring molecular representations, biological activity prediction and toxicity assessment.
+**Languages**
 
-**Stack:** Python, PyTorch, Machine Learning
+<img src="https://skillicons.dev/icons?i=python,java,cpp,ts&amp;theme=dark" alt="Python, Java, C++, TypeScript"/>
 
-## Currently Exploring
+**Backend & frontend**
+
+<img src="https://skillicons.dev/icons?i=fastapi,spring,react&amp;theme=dark" alt="FastAPI, Spring Boot, React"/>
+
+**AI & machine learning**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&amp;theme=dark" alt="PyTorch, TensorFlow, scikit-learn"/>
+
+`RAG` · `LLMs` · `Embeddings`
+
+**Databases & infrastructure**
+
+<img src="https://skillicons.dev/icons?i=postgres,docker,git,linux,postman&amp;theme=dark" alt="PostgreSQL, Docker, Git, Linux, Postman"/>
+
+`SQL` · `pgvector` · `REST APIs`
+
+</div>
+
+---
+
+## Featured projects
+
+| Project | Overview |
+| --- | --- |
+| **CompanyOS — Enterprise AI Assistant** | Permission-aware RAG, document ingestion, role-based access control and source-grounded responses. <br> `FastAPI` `React` `PostgreSQL` `pgvector` `Docker` <br> *Private repository.* |
+| **FinSimX — Trading Engine** | Simulated exchange with price-time priority matching, wallet management, settlement and real-time updates. <br> `Java` `Spring Boot` `PostgreSQL` `WebSockets` |
+| **[Drug Discovery](https://github.com/AtharvaRaut-01/Drug-Discovery)** | Machine learning for molecular representations, biological activity prediction and toxicity assessment. <br> `Python` `PyTorch` `Machine Learning` |
+| **[Mini OS Simulator](https://github.com/AtharvaRaut-01/MIni-os-simulator)** | Educational operating system simulation exploring core systems concepts. |
+
+---
+
+## GitHub analytics
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AtharvaRaut-01&amp;theme=github_dark" alt="GitHub profile activity summary"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AtharvaRaut-01&amp;theme=github_dark" alt="GitHub statistics"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AtharvaRaut-01&amp;theme=github_dark" alt="Repositories by language"/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=AtharvaRaut-01&amp;background=0D1117&amp;border=30363D&amp;stroke=52525B&amp;ring=A1A1AA&amp;fire=E4E4E7&amp;currStreakNum=FAFAFA&amp;sideNums=D4D4D8&amp;currStreakLabel=D4D4D8&amp;sideLabels=A1A1AA&amp;dates=8B949E" alt="GitHub contribution streak"/>
+
+### Contribution activity
+
+[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AtharvaRaut-01&bg_color=0d1117&color=d4d4d8&line=a1a1aa&point=ffffff&area=true&area_color=52525b&hide_border=true)](https://github.com/AtharvaRaut-01)
+
+<sub>Statistics are generated by third-party services and may be cached or limited to public activity.</sub>
+
+</div>
+
+---
+
+## Currently exploring
 
 - Distributed systems and scalable backend architecture
-- AI infrastructure and RAG evaluation
+- AI infrastructure, retrieval quality and RAG evaluation
 - Data structures and algorithms
 - Application security and authentication
 
 ## Education
 
 **Vishwakarma Institute of Technology, Pune**  
-B.Tech — Artificial Intelligence & Data Science  
-Expected graduation: 2027
+B.Tech — Artificial Intelligence & Data Science · Expected graduation 2027
 
-## Connect
+<div align="center">
 
-[GitHub](https://github.com/AtharvaRaut-01)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:52525b,50:27272a,100:09090b&amp;height=110&amp;section=footer&amp;animation=fadeIn" alt="Monochrome footer"/>
+
+</div>
